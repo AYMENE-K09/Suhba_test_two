@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>صحبة صالحة | SUHBA SALIHA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Scheherazade+New:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'cream': '#F7F4E9',
+              'mint': '#A7D7C5',
+              'gold': '#C5A572',
+              'dark-bg': '#1a202c',
+              'dark-text': '#F7F4E9',
+              'dark-accent': '#C5A572',
+            },
+            fontFamily: {
+              'sans': ['Inter', 'sans-serif'],
+              'amiri': ['QuranWarsh', 'Amiri', 'serif'],
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideDown: {
+                '0%': { transform: 'translateY(-10px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(20px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+              'slide-down': 'slideDown 0.3s ease-out forwards',
+              'slide-up': 'slideUp 0.4s ease-out forwards',
+              'float': 'float 4s ease-in-out infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html, body, #root, * {
+          scrollbar-width: none !important;
+          -ms-overflow-style: none !important;
+          user-select: none !important;
+          -webkit-user-select: none !important;
+          -moz-user-select: none !important;
+          -ms-user-select: none !important;
+          -webkit-touch-callout: none !important;
+      }
+      html::-webkit-scrollbar, 
+      body::-webkit-scrollbar, 
+      #root::-webkit-scrollbar, 
+      *::-webkit-scrollbar {
+          display: none !important;
+          width: 0px !important;
+          height: 0px !important;
+          background: transparent !important;
+      }
+      .animate-fade-in { opacity: 0; }
+      @font-face {
+        font-family: 'QuranWarsh';
+        src: url('https://raw.githubusercontent.com/AYMENE-K09/Suhba_resources/main/Mushaf_Fonts/UthmanicWarsh%20V21.ttf') format('truetype');
+        font-display: swap;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-C5lEga9I.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
